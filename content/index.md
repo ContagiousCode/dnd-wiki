@@ -2,8 +2,7 @@
 title: Home
 ---
 # Game Information
-[[Compendium|Player Guide]]
-
+[[Game/Player Guide/index|Player Guide]]
 
 # World Information
 

@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
   pageTitle: Planting Seeds
-  pageTitleSuffix: "Test Suffix"
+  pageTitleSuffix: " - Planting Seeds"
   enableSPA: true
   enablePopovers: true
   analytics:
@@ -21,23 +21,23 @@ configuration:
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#faf8f8"      # Background
+        lightgray: "#e5e5e5"  # Borders
+        gray: "#b8b8b8"       # Graph links/heavy borders
+        darkgray: "#4e4e4e"   # Body text
+        dark: "#2b2b2b"       # Header text/icons
+        secondary: "#284b63"  # Primary (links/current graph)
+        tertiary: "#84a59d"   # Secondary (hover/visited)
+        highlight: rgba(143, 159, 169, 0.15)  # Internal links/code highlights
+        textHighlight: "#fff23688"  # md highlighted text
       darkMode:
         light: "#161618"
         lightgray: "#393639"
         gray: "#646464"
         darkgray: "#d4d4d4"
         dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
+        secondary: "#666666" 
+        tertiary: "#111111"
         highlight: rgba(143, 159, 169, 0.15)
         textHighlight: "#b3aa0288"
   links:
@@ -108,8 +108,9 @@ plugins:
     enabled: true
     options:
       theme: its-theme
-      mode: both
+      mode: dark
       variation: ttrpg-dnd
+      styleSettings: "./style-settings.json"
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
@@ -142,7 +143,7 @@ plugins:
   - source: "@quartz-community/content-page"
     enabled: true
   - source: "@quartz-community/folder-page"
-    enabled: true
+    enabled: false
   - source: "@quartz-community/tag-page"
     enabled: true
   - source: "@quartz-community/explorer"
@@ -189,7 +190,7 @@ plugins:
       position: left
       priority: 10
   - source: "@quartz-community/darkmode"
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 30
