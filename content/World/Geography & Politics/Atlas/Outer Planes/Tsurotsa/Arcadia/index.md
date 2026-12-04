@@ -1,0 +1,5 @@
+---
+title: Arcadia
+aliases:
+  - Arcadia
+---

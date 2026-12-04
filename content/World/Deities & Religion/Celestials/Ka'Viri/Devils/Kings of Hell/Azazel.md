@@ -17,14 +17,15 @@ tags:
 <div class="info-box">
 	<h1>Info</h1>
 	
-	<img src="" alt="Bleeding Heart Emblem" width="250" height="250">
+	<img src="./Gallery/npcs/Azazel.png" alt="Azazel, King of Gehenna" width="250" height="250">
 	
 	<h2>Pronunciation</h2>
 	<p>uh-ZAY-zull</p>
 	
-	<h2>Description</h2>
-	<p>Once the greatest Archangel of Vatsurot, Azazel now works as the leader of the Kings of Hell and ruler of the highest layer of the Nine Hells.</p>
-	
 	<h2>Rank</h2>
 	<p>King of <a href="./World/Geography & Politics/Atlas/Outer Planes/Tsuriona/Gehenna/index">Gehenna</a></p>
+	
+	<h2>Appearance</h2>
+	<p>Pale skin, heterochromia (right eye blue, left eye red), and black feathered wings</p>
+	
 </div>
