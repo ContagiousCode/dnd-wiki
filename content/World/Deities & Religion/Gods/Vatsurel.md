@@ -1,0 +1,1 @@
+The god of [[World/Geography & Politics/Atlas/Tsurela/index|The Mortal Planes]] 

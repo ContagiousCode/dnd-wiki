@@ -1,0 +1,1 @@
+Daughter of [[Hesa]] and [[Vatsurion]], goddess of strife

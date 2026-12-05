@@ -5,3 +5,4 @@ aliases:
   - goddess of death
   - Death
 ---
+The goddess of death

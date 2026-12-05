@@ -1,0 +1,1 @@
+The god of [[World/Geography & Politics/Atlas/Outer Planes/Tsurotsa/index|The Upper Planes]]
