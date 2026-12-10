@@ -83,6 +83,8 @@ plugins:
     order: 30
   - source: "@quartz-community/table-of-contents"
     enabled: true
+    options:
+      maxDepth: 6
     order: 50
     layout:
       position: right

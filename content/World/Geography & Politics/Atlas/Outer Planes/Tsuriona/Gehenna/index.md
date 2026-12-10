@@ -6,3 +6,4 @@ aliases:
   - Nine Hells
   - Eriel
 ---
+# Seal

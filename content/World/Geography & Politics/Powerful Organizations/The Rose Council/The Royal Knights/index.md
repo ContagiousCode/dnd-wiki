@@ -5,4 +5,4 @@ aliases:
   - The Knights
   - The Thorns
 ---
-The Knights, also known as the Thorns, serve as the nations military, act as the King’s personal guard, and oversee non-magical law.
+The Knights, also known as the Thorns, serve as the nations military, act as the King’s personal guard, and oversee non-magical law through their police force.

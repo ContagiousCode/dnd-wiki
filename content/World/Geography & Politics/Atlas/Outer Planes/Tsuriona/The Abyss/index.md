@@ -4,4 +4,5 @@ aliases:
   - The Abyss
   - The Pit
   - Maia
+  - Chaos
 ---

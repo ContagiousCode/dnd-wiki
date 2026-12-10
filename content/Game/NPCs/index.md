@@ -1,0 +1,1 @@
+Notable NPCs met along your journey.

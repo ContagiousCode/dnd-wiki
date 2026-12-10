@@ -1,5 +1,8 @@
 ---
 title: Terralia
+aliases:
+  - Terralia
+  - The Mortal Plane
 tags:
   - plane
   - location

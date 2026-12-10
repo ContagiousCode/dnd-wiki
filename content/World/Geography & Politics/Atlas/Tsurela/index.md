@@ -2,7 +2,8 @@
 title: Tsurela
 aliases:
   - Inner Planes
-  - Mortal Planes
   - Counter Planes
+  - Living Planes
+  - Tsurela
 ---
 Tsurela is host to the planes of existence in which most mortal beings reside.

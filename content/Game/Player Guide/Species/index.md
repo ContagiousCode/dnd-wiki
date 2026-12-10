@@ -1,1 +1,1 @@
-There are playable species
+Almost any of the species in the 2014/2024 PHBs are available to play – Except for Aasimar (see [[Caelari]]) and Dragonborn (msg me about it) – as well as a lot from D&D beyond and some homebrew ones. There are ~40 playable species for you to pick from.
